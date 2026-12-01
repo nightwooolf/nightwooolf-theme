@@ -54,11 +54,40 @@
     "header": {
       "type": "header",
       "blocks": {
+        "mega_menu_aAf3dF": {
+          "type": "mega_menu",
+          "settings": {
+            "title": "",
+            "title_1": "",
+            "description_1": "",
+            "link_1": "",
+            "title_2": "",
+            "description_2": "",
+            "link_2": "",
+            "title_3": "",
+            "description_3": "",
+            "link_3": "",
+            "title_4": "",
+            "description_4": "",
+            "link_4": "",
+            "title_5": "",
+            "description_5": "",
+            "link_5": "",
+            "icon_width": 100,
+            "sale_text": "",
+            "btn_text": "Shop now",
+            "btn_link": "shopify://collections/all",
+            "btn_size": "medium",
+            "bgColor": "#ffffff",
+            "hightlightColor": "#ce7366",
+            "textColor": "#000000"
+          }
+        },
         "d2009c92-edd6-4927-8d17-1fead684180b": {
           "type": "mega_menu",
           "settings": {
             "title": "TV Headphones",
-            "image_1": "shopify://shop_images/Memory_Learning_Headphones_215fe4d5-3733-414c-8df7-480969f635cc.jpg",
+            "image_1": "shopify://shop_images/Brand.jpg",
             "title_1": "",
             "description_1": "",
             "link_1": "shopify://collections",
@@ -86,6 +115,7 @@
         }
       },
       "block_order": [
+        "mega_menu_aAf3dF",
         "d2009c92-edd6-4927-8d17-1fead684180b"
       ],
       "custom_css": [
