@@ -560,18 +560,17 @@
       "blocks": {
         "text_wUCt9z": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "Wireless Headphone for TV Watching with USB Transmitter"
           }
         },
         "sku_GDpREh": {
           "type": "sku",
-          "disabled": true,
           "settings": {}
         },
         "title_9L3mbC": {
           "type": "title",
-          "disabled": true,
           "settings": {}
         },
         "inventory_PUVytg": {
