@@ -100,7 +100,18 @@
       }
     }
     </script>
-  </head>
+    <script id='merchantWidgetScript'
+            src="https://www.gstatic.com/shopping/merchant/merchantwidget.js"
+            defer>
+    </script>
+    <script type="text/javascript">
+      merchantWidgetScript.addEventListener('load', function () {
+        merchantwidget.start({
+         position: 'RIGHT_BOTTOM'
+       });
+      });
+    </script>
+</head>
   <body class="{% if template == 'cart' %}template-cart{% endif %} main-wrapper">
     <a class="btn unstyled-link skip-to-content-link  focus-inside" href="#MainContent">
       {{ 'accessibility.skip_to_text' | t }}
