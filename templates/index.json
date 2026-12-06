@@ -375,10 +375,10 @@
         "content_position": "middle",
         "text_alignment": "center",
         "color_scheme": "scheme-10d07f3f-8a29-4d3b-a1e9-97a250b6a1a9",
-        "top_space_desktop": 15,
-        "bottom_space_desktop": 15,
-        "top_space_mobile": 15,
-        "bottom_space_mobile": 10
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 35,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 25
       }
     },
     "scrolling_text_WgmqQf": {
