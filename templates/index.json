@@ -296,12 +296,6 @@
             "collection": "over-ear-headphones"
           }
         },
-        "collection_NpqaLr": {
-          "type": "collection",
-          "settings": {
-            "collection": "memory-learning-headphones"
-          }
-        },
         "collection_7WXNhq": {
           "type": "collection",
           "settings": {
@@ -313,13 +307,19 @@
           "settings": {
             "collection": "neckband-tv-earbuds"
           }
+        },
+        "collection_NpqaLr": {
+          "type": "collection",
+          "settings": {
+            "collection": "memory-learning-headphones"
+          }
         }
       },
       "block_order": [
         "collection_F9aVdP",
-        "collection_NpqaLr",
         "collection_7WXNhq",
-        "collection_gPLVYx"
+        "collection_gPLVYx",
+        "collection_NpqaLr"
       ],
       "settings": {
         "collections_column": 4,
@@ -349,7 +349,7 @@
         "text_Ux9WmP": {
           "type": "text",
           "settings": {
-            "text": "<p>Focusing on the human connections among community members,we are committed to becoming an outstanding wireless audio solutions provider.</p><p>Through high-quality audio products,we are building a more &nbsp;inclusive, interactive and engaging<em><strong> “Community Audio Ecosystem”</strong></em> ,and offering our audio products and services to every senior,child and youth in the community.</p><p>Not sure which headset suits a parent or grandparent? Our guide to the <a href=\"https://www.nightwooolf.com/blogs/news/the-best-wireless-tv-headphones-for-seniors-latest-buying-guide\" title=\"https://www.nightwooolf.com/blogs/news/the-best-wireless-tv-headphones-for-seniors-latest-buying-guide\">best wireless TV headphones for seniors</a> &nbsp;compares range, battery, volume and fit in one page.</p>"
+            "text": "<p>Focusing on the human connections among community members,we are committed to becoming an outstanding wireless audio solutions provider.</p><p>Through high-quality audio products,we are building a more &nbsp;inclusive, interactive and engaging<em><strong> “Community Audio Ecosystem”</strong></em> ,and offering our audio products and services to every senior,child and youth in the community.</p><p>Our product range covers <a href=\"/products/wireless-tv-headphones-for-seniors-with-large-buttons\" title=\"Wireless TV Headphones for Seniors with Large Buttons\">wireless TV headphones for seniors</a>, <a href=\"/products/nightwoolf-2-4-ghz-portable-wireless-seniors-tv-speakers\" title=\"Portable Wireless Seniors TV Speaker for Watching TV\">assistive TV speakers for seniors</a>, <a href=\"/collections/neckband-tv-earbuds\" title=\"Neckband TV Earbuds\">neckband TV earbuds</a>, <a href=\"/collections/bluetooth-adapters\" title=\"Bluetooth TV Adapters\">Bluetooth adapters for TVs and computers</a>, <a href=\"/collections/memory-learning-headphones\" title=\"Memory & Language Learning Headsets\">memory-enhancing study headphones for teens</a>, and high-fidelity noise-cancelling Bluetooth headphones.</p><p>Not sure which headset suits a parent or grandparent? Our guide to the <a href=\"https://www.nightwooolf.com/blogs/news/the-best-wireless-tv-headphones-for-seniors-latest-buying-guide\" title=\"https://www.nightwooolf.com/blogs/news/the-best-wireless-tv-headphones-for-seniors-latest-buying-guide\">best wireless TV headphones for seniors</a> &nbsp;compares range, battery, volume and fit in one page.</p>"
           }
         },
         "button_NYgTkj": {
@@ -369,6 +369,7 @@
       "name": "Nightwooolf Community Audio Ecosystem",
       "settings": {
         "image1": "shopify://shop_images/Memory_Learning_Headphones_Bluetooth_5.3_with_Real-Time_Echoic_for_Reading_Practice_Language_Training_Multisensory_Learning.jpg",
+        "image2": "shopify://shop_images/Memory-enhancing_Study_Learning_Headphones.jpg",
         "image_height": "auto",
         "image_width": "auto",
         "layout_style": "both_image_last",
@@ -534,7 +535,7 @@
         "desktop_height": "auto",
         "mobile_height": "mobile-adapt-image",
         "image": "shopify://shop_images/Wireless_TV_Headphones_for_Seniors_with_Large_Buttons_2.png",
-        "video_url": "",
+        "video_url": "https://www.youtube.com/watch?v=emPSyC6f_V4",
         "video": "shopify://files/videos/Wireless TV Headphones for Seniors with Large Buttons.mp4",
         "overlay_text": true,
         "font_family_contet": "heading",
