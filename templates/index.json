@@ -330,7 +330,7 @@
         "image_size": "auto",
         "color_scheme": "",
         "top_space_desktop": 35,
-        "bottom_space_desktop": 25,
+        "bottom_space_desktop": 35,
         "top_space_mobile": 30,
         "bottom_space_mobile": 20
       }
