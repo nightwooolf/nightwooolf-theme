@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
@@ -15,13 +24,14 @@
     "44c3d7fa-f8d0-4d90-873c-64f2424b1085": {
       "type": "featured-collection",
       "settings": {
+        "custom_class": "custom_featured_collection_class",
         "grid_image_size": "auto",
         "heading": "You may also like",
         "heading_size": "h3",
         "heading_size_mobile": "h3_mobile",
         "heading_alignment": "left",
         "enable_collection_title": false,
-        "collection": "",
+        "collection": "tv-headphones",
         "products_style": true,
         "products_to_show": 8,
         "columns_desktop": 4,
@@ -37,5 +47,8 @@
       }
     }
   },
-  "order": ["main", "44c3d7fa-f8d0-4d90-873c-64f2424b1085"]
+  "order": [
+    "main",
+    "44c3d7fa-f8d0-4d90-873c-64f2424b1085"
+  ]
 }
