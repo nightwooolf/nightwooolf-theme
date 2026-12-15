@@ -353,27 +353,30 @@
         font-size:28px !important;
     }
  }
- /* 1. 描述内宽表格改为“表格自身”横向滚动，不再撑宽整页 */
-.product-description table,
-.rte table {
-  display: block;
-  width: 100% !important;
-  max-width: 100%;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  touch-action: pan-x pan-y;
-  height: 100% !important;
-}
+ @media screen and ( max-width : 749px ) {
+    /* 1. 描述内宽表格改为“表格自身”横向滚动，不再撑宽整页 */
+    .product-description table,
+    .rte table {
+    display: block;
+    width: 100% !important;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pan-y;
+    height: 100% !important;
+    }
 
-.product-description table tr th,
-.product-description table tr td,
-.rte table tr th,
-.rte table tr td {
-  min-width: 110px; /* 保证列不被压扁 */
-}
+    .product-description table tr th,
+    .product-description table tr td,
+    .rte table tr th,
+    .rte table tr td {
+    min-width: 110px; /* 保证列不被压扁 */
+    }
 
-/* 2. 兜底：彻底禁止整页横向拖动（用 clip，不用 hidden，不影响 sticky/fixed） */
-html body {
-  overflow-x: clip;
-}
+    /* 2. 兜底：彻底禁止整页横向拖动（用 clip，不用 hidden，不影响 sticky/fixed） */
+    html body {
+    overflow-x: clip;
+    }
+ }
+ 
 
