@@ -353,4 +353,10 @@
         font-size:28px !important;
     }
  }
+ @media screen and (max-width: 749px) {
+  .product-description {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
 
