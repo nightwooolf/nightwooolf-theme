@@ -926,7 +926,7 @@
             "tab_2_enabled": true,
             "tab_2_title": "Reviews",
             "tab_2_content": "",
-            "tab_2_liquid": "<div class=\"product-reviews AirReviews-Widget AirReviews-Widget--Block\"></div>",
+            "tab_2_liquid": "<div class=\"jdgm-widget jdgm-review-widget\" data-id=\"{{ product.id }}\" data-product-title=\"{{ product.title | escape }}\" data-from-widget=\"true\"></div>",
             "tab_3_enabled": true,
             "tab_3_title": "Support",
             "tab_3_content": "",
