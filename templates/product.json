@@ -60,6 +60,10 @@
             "minimun_inventory": 6
           }
         },
+        "judge_me_reviews_preview_badge_zga4MY": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
         "c033bf0d-321c-4c90-a67b-21ed411255b8": {
           "type": "price",
           "settings": {
@@ -146,6 +150,7 @@
         "custom_liquid_VLt7NW",
         "c8783707-288a-47a5-b19f-6d912688f905",
         "15246e45-9a22-49c1-9538-e094ce9e25d8",
+        "judge_me_reviews_preview_badge_zga4MY",
         "c033bf0d-321c-4c90-a67b-21ed411255b8",
         "b6ff0a73-18aa-413b-bfac-7c95f307582f",
         "36016639-bfaa-48ba-ba1a-2c131fe30e62",
