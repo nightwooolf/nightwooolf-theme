@@ -8,13 +8,13 @@
     {% when 'title' %}
       <div class="heading-header" {{ block.shopify_attributes }}>
         {% if productInfo %}
-          <h1 class="product-title font-heading" tabindex="0">
+          <h2 class="product-title font-heading" tabindex="0">
             {% if product != blank %}
               <a href="{{ product.url }}" class="">{{- product.title | strip_html -}}</a>
             {% else %}
               {{ 'onboarding.product_title' | t }}
             {% endif %}
-          </h1>
+          </h2>
         {% else %}
           <h1 class="product-title font-heading" tabindex="0">{{- product.title | strip_html -}}</h1>
         {% endif %}

@@ -31,8 +31,6 @@
     {%- unless settings.type_heading_font.system? and settings.type_body_font.system? -%}
       <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
     {%- endunless -%}
-    <link rel="preload" href="{{ 'poppins_n4.0ba78fa7287f843e27c9c0ab593de2cb6c21e2b9.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="{{ 'poppins_i7.42fd71d30859202f8c8cde020bf72a48bb0f05a6.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin>
 
     <title>
       {{ page_title }}
@@ -43,7 +41,31 @@
       {%- endunless -%}
     </title>
 
-    <meta name="description" content="{{ page_description | default: shop.description | default: shop.name | escape }}">
+    {%- liquid
+      assign meta_description = page_description
+      if meta_description == blank
+        case request.page_type
+          when 'index'
+            assign meta_description = shop.description | strip_html | strip
+          when 'collection'
+            assign meta_description = collection.description | strip_html | strip | truncate: 155
+          when 'article'
+            assign meta_description = article.excerpt_or_content | strip_html | strip | truncate: 155
+          when 'policy'
+            assign meta_description = page_title | append: ' — ' | append: shop.name | append: ' store policy covering orders, shipping and returns.'
+          when 'search'
+            assign meta_description = 'Search ' | append: shop.name | append: ' for wireless TV headphones, speakers and Bluetooth adapters built for seniors and hard-of-hearing viewers.'
+          when 'cart'
+            assign meta_description = 'Review the items in your ' | append: shop.name | append: ' cart before checkout.'
+          when 'blog'
+            assign meta_description = blog.title | append: ' — buying guides, comparisons and setup help for TV headphones, TV speakers and Bluetooth adapters.'
+        endcase
+      endif
+      if meta_description == blank
+        assign meta_description = page_title | append: ' | ' | append: shop.name
+      endif
+    -%}
+    <meta name="description" content="{{ meta_description | escape }}">
     {{ content_for_header }}
     {%- if request.page_type == 'index' -%}
     {%- for section in template.sections -%}
