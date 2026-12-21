@@ -4019,6 +4019,7 @@ show-more-button .link .label-text {
 .cart-tools-main #getshipping:target,
 .cart-tools-main #ordernote:target,
 .cart-tools-main #giftwrap:target,
+.cart-tools-main #cartcoupon:target,
 .cart-tools-wrapper.active {
   display: block;
   transform: translateY(0);

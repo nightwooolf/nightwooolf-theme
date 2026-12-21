@@ -465,6 +465,43 @@ class ShippingCalculator extends HTMLElement {
 
 customElements.define("shipping-calculator", ShippingCalculator);
 
+if (!customElements.get("cart-coupon")) {
+  customElements.define(
+    "cart-coupon",
+    class CartCoupon extends HTMLElement {
+      constructor() {
+        super();
+        this.input = this.querySelector('input[name="discount"]');
+        this.button = this.querySelector(".cart-coupon-btn");
+        if (!this.input || !this.button) return;
+        this.button.addEventListener("click", this.applyDiscount.bind(this));
+        this.input.addEventListener("keydown", (event) => {
+          if (event.key === "Enter") {
+            event.preventDefault();
+            this.applyDiscount();
+          }
+        });
+      }
+
+      applyDiscount() {
+        const code = this.input.value.trim();
+        if (!code) {
+          this.input.focus();
+          return;
+        }
+        const rootUrl =
+          typeof routes !== "undefined" && routes.root_url ? routes.root_url : "/";
+        this.input.setAttribute("readonly", "readonly");
+        this.button.setAttribute("disabled", "disabled");
+        this.button.classList.add("loading");
+        window.location.href = `/discount/${encodeURIComponent(code)}?redirect=${encodeURIComponent(
+          `${rootUrl}cart`,
+        )}`;
+      }
+    },
+  );
+}
+
 if (typeof subscribe === "function" && typeof PUB_SUB_EVENTS !== "undefined") {
   subscribe(PUB_SUB_EVENTS.cartUpdate, function () {
     const cartItems = document.querySelector("cart-items");
