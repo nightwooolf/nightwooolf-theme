@@ -124,6 +124,7 @@
         endfor
       -%}
     {%- when 'quantity' -%}
+      {% render 'product-coupon' %}
       {% render 'quantity', product: product, product_form_id: product_form_id, block: block %}
 
     {%- when 'volume_pricing' -%}

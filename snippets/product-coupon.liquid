@@ -1,0 +1,57 @@
+<div class="product-coupon" data-coupon-box>
+  <div class="product-coupon-box">
+    <span class="product-coupon-box__label">Coupon code</span>
+    <span class="product-coupon-box__code" data-coupon-code>lucky10</span>
+  </div>
+  <button type="button" class="product-coupon-box__copy" data-coupon-copy>Copy code</button>
+</div>
+
+<script>
+  (function () {
+    if (window.couponCopyBound) return;
+    window.couponCopyBound = true;
+
+    function copyText(text, done) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+        return;
+      }
+      fallback();
+
+      function fallback() {
+        var input = document.createElement('textarea');
+        input.value = text;
+        input.setAttribute('readonly', '');
+        input.style.position = 'fixed';
+        input.style.top = '-1000px';
+        document.body.appendChild(input);
+        input.select();
+        try {
+          document.execCommand('copy');
+          done();
+        } catch (error) {
+          /* 复制失败时保留原文，用户可手动选中 */
+        }
+        document.body.removeChild(input);
+      }
+    }
+
+    document.addEventListener('click', function (event) {
+      var button = event.target.closest('[data-coupon-copy]');
+      if (!button) return;
+
+      var box = button.closest('[data-coupon-box]');
+      var code = box.querySelector('[data-coupon-code]').textContent.trim();
+
+      copyText(code, function () {
+        var original = button.textContent;
+        button.textContent = 'Copied!';
+        button.classList.add('is-copied');
+        setTimeout(function () {
+          button.textContent = original;
+          button.classList.remove('is-copied');
+        }, 2000);
+      });
+    });
+  })();
+</script>
