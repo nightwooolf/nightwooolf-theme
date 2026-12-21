@@ -933,7 +933,7 @@
             "tab_2_content": "",
             "tab_2_liquid": "<div class=\"jdgm-tab-slot\">\n  <p style=\"color:#999\">Loading reviews…</p>\n</div>\n<script>\n(function () {\n  var slot = document.currentScript.previousElementSibling;\n  var tries = 0;\n  var timer = setInterval(function () {\n    var widget = document.getElementById('judgeme_product_reviews');\n    if (widget) {\n      clearInterval(timer);\n      var holder = widget.closest('.shopify-block');\n      var appSection = widget.closest('.shopify-section');\n      slot.innerHTML = '';\n      slot.appendChild(widget);\n      if (holder) holder.style.display = 'none';\n      if (appSection && appSection.querySelectorAll('.shopify-block').length === 1) {\n        appSection.style.display = 'none';\n      }\n    } else if (++tries > 300) {\n      clearInterval(timer);\n      slot.innerHTML = '';\n    }\n  }, 30);\n})();\n</script>",
             "tab_3_enabled": true,
-            "tab_3_title": "Support",
+            "tab_3_title": "Manual",
             "tab_3_content": "",
             "tab_3_liquid": "<div class=\"product-support\">\n    <span class=\"title\">{{ product.title }}</span>\n    <p>\n      <a class=\"download-btn\" href=\"{{ product.metafields.custom.pdf| file_url  }}\" target=\"_blank\">Download</a>\n    </p>\n  </div>",
             "tab_4_enabled": false,
