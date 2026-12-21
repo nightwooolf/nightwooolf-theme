@@ -1,76 +1,62 @@
 .free-shipping-wrapper {
-  padding-right: 5px;
-  margin-bottom: 30px;
+  margin-bottom: 24px;
 }
 
 .free-shipping-content {
-  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.free-shipping-message {
+  margin: 0;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.free-shipping-percent {
+  flex: 0 0 auto;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: rgba(0, 0, 0, 0.05);
+  color: var(--bodyTextColor);
+  font-size: var(--textXsmall);
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
 }
 
 .free-shipping-progress {
-  border: 1px solid var(--bodyTextColor);
-  height: 8px;
-  width: 100%;
   position: relative;
-}
-
-@keyframes progressbar {
-  from {
-    background-position: 0 0;
-  }
-
-  to {
-    background-position: -60px -60px;
-  }
+  width: 100%;
+  height: 6px;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--borderColor);
+  overflow: hidden;
 }
 
 .free-shipping-bar {
   position: absolute;
   top: 0;
-  left: 0;
-  right: 0;
   bottom: 0;
-  transform-origin: center left;
-  background: var(--successMsgbg);
-  width: 66%;
-  background-image: linear-gradient(
-    135deg,
-    rgba(255, 255, 255, 0.3) 0,
-    rgba(255, 255, 255, 0.3) 25%,
-    rgba(255, 255, 255, 0) 25%,
-    rgba(255, 255, 255, 0) 50%,
-    rgba(255, 255, 255, 0.3) 50%,
-    rgba(255, 255, 255, 0.3) 75%,
-    rgba(255, 255, 255, 0) 75%,
-    rgba(255, 255, 255, 0) 100%
-  );
-  background-size: 1rem 1rem;
-  animation: 5s linear infinite progressbar;
+  left: 0;
+  right: auto;
+  width: 0;
+  border-radius: inherit;
+  background: var(--btnBgColor);
+  background-image: none;
+  animation: none;
+  transition: width 0.45s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.free-shipping-bar[style="width:100%"] .badge-precent {
-  left: calc(100% - 50px);
-}
-
-.badge-precent {
-  font-size: var(--textSmall);
-  line-height: 14px;
-  text-align: center;
-  background-color: var(--successMsgbg);
-  padding: 5px 10px;
-  border-radius: 46px;
-  color: var(--successMsgText);
-  position: absolute;
-  left: calc(100% - 0px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 55px;
-  height: 28px;
-  border: 1px solid var(--bodyTextColor);
-  top: -12px;
-  background-image: unset;
-  transition: all 0.5s ease;
+@media (prefers-reduced-motion: reduce) {
+  .free-shipping-bar {
+    transition: none;
+  }
 }
 
 .minicart-panel .side-drawer-modal-inner {

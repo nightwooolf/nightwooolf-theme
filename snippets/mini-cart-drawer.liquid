@@ -113,16 +113,13 @@
                         assign shippingRatePercentage = 100
                       endif
                     %}
-                    <div class="free-shipping-wrapper hidden" data-shipping-bar-wrapper>
+                    <div class="free-shipping-wrapper" data-shipping-bar-wrapper>
                       <div class="free-shipping-content">
                         <p class="textSmall free-shipping-message">{{ shippingText }}</p>
+                        <span class="free-shipping-percent" data-shipping-percentage>{{ shippingRatePercentage }}%</span>
                       </div>
                       <div class="free-shipping-progress">
-                        <div class="free-shipping-bar" data-shipping-bar style="width:{{ shippingRatePercentage }}%">
-                          <span class="free-shipping-bar badge-precent " data-shipping-percentage>
-                            {{- shippingRatePercentage }}%</span
-                          >
-                        </div>
+                        <div class="free-shipping-bar" data-shipping-bar style="width:{{ shippingRatePercentage }}%"></div>
                       </div>
                     </div>
                   {% endif %}

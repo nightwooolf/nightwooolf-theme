@@ -3855,7 +3855,7 @@ show-more-button .link .label-text {
 }
 
 .cart-summary-inner .free-shipping-progress {
-  background-color: var(--bodyColor);
+  background-color: var(--borderColor);
 }
 
 .cart-content {
