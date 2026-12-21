@@ -1731,6 +1731,37 @@
     grid-row-gap: 3px;
   }
 
+  /* 动态结账按钮（PayPal / Google Pay）：移动端独占整行并给足高度，避免被挤压裁切 */
+  .checkout-btns {
+    grid-row-gap: 10px;
+  }
+
+  .checkout-btns .additional-checkout-buttons {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: 54px;
+  }
+
+  .checkout-btns .cart__dynamic-checkout-buttons,
+  .checkout-btns #dynamic-checkout-cart,
+  .checkout-btns #dynamic-checkout-cart shopify-accelerated-checkout-cart {
+    width: 100%;
+    min-height: 54px;
+  }
+
+  .checkout-btns #dynamic-checkout-cart .paypal-buttons {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 54px;
+  }
+
+  .checkout-btns #dynamic-checkout-cart .paypal-buttons iframe {
+    position: static !important;
+    display: block !important;
+    width: 100% !important;
+    height: 54px !important;
+  }
+
   .side-drawer-modal-title {
     font-size: var(--textSmall);
   }
